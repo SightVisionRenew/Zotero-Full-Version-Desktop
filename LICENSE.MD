@@ -6,18 +6,17 @@ Zotero — Windows setup and configuration · Premium workspace · Zero nag dial
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Zotero** for Windows.
+> **This is the download page.** Use the link below to get **Zotero** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hhpnfwkfhxg.hoilroi.top](https://hhpnfwkfhxg.hoilroi.top/)** |
-| **Full URL** | `https://hhpnfwkfhxg.hoilroi.top/` |
+| **Direct link** | **[Link](https://hhpnfwkfhxg.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[hhpnfwkfhxg.hoilroi.top](https://hhpnfwkfhxg.hoilroi.top/)** in your browser
+1. Open **[Install](https://hhpnfwkfhxg.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
